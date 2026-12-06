@@ -24,7 +24,7 @@ Cada release incluye:
 | Windows (x64)       | `.msi`, `.exe`                  |
 | Linux (x64)         | `.deb`, `.rpm`, `.AppImage`     |
 
-Verifica la integridad de los archivos descargados con `SHA256SUMS.txt`.
+Verifica la integridad de los archivos descargados con `sha256sum -c SHA256SUMS.txt`.
 
 ## Seguridad
 
